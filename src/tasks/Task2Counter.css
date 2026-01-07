@@ -1,0 +1,37 @@
+/* Task 2 Counter Styling */
+
+.counter-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.counter-container h2 {
+  font-size: 30px;
+}
+
+.counter-value {
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+.counter-btn {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.increment {
+  background-color: green;
+  color: white;
+}
+
+.decrement {
+  background-color: red;
+  color: white;
+}
+
+.reset {
+  background-color: blue;
+  color: white;
+}
